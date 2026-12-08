@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.png" alt="Warehouse Operations Analytics: SQL analysis of 5,000 warehouse orders" width="100%">
+  <img src="banner%20(3).png" alt="Warehouse Operations Analytics: SQL analysis of 5,000 warehouse orders" width="100%">
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@ This project answers those questions with SQL, the way a supply chain analyst wo
 
 ### 1. Peak hours are slower
 
-<p align="center"><img src="docs/peak_hours.png" alt="Orders by hour of day with peak hours highlighted, and average fulfilment time as a line" width="850"></p>
+<p align="center"><img src="peak_hours.png" alt="Orders by hour of day with peak hours highlighted, and average fulfilment time as a line" width="850"></p>
 
 50% of orders arrive in 7 of the 24 hours (10:00–12:59 and 17:00–20:59). That's about 358 orders an hour, against 147 an hour the rest of the day. Orders in those hours take **65.3 minutes** on average to fulfil, against **52.6 minutes** otherwise, roughly 13 minutes longer.
 
@@ -45,7 +45,7 @@ This project answers those questions with SQL, the way a supply chain analyst wo
 
 ### 2. The evening delivery slot costs the most
 
-<p align="center"><img src="docs/slot_cost.png" alt="Average cost per delivery by slot" width="620"></p>
+<p align="center"><img src="slot_cost.png" alt="Average cost per delivery by slot" width="620"></p>
 
 The 18:00–21:00 slot averages **₹104** per delivery against **₹88** for 09:00–12:00, about 19% more. Average distance is almost the same in every slot (22.8–23.2 km), so the gap comes from the slot itself, not from longer trips.
 
@@ -53,7 +53,7 @@ The 18:00–21:00 slot averages **₹104** per delivery against **₹88** for 09
 
 ### 3. Sales are concentrated in a few SKUs
 
-<p align="center"><img src="docs/sku_pareto.png" alt="Pareto chart of SKU sales value with cumulative share" width="720"></p>
+<p align="center"><img src="sku_pareto.png" alt="Pareto chart of SKU sales value with cumulative share" width="720"></p>
 
 The top 20% of SKUs (7 of 36) bring in **49%** of sales value. The bottom 20% bring in **under 2%**.
 
@@ -61,7 +61,7 @@ The top 20% of SKUs (7 of 36) bring in **49%** of sales value. The bottom 20% br
 
 ### 4. Picker performance is tightly clustered
 
-<p align="center"><img src="docs/picker_uph.png" alt="Units per hour for each of the 8 pickers" width="620"></p>
+<p align="center"><img src="picker_uph.png" alt="Units per hour for each of the 8 pickers" width="620"></p>
 
 All 8 pickers fall between **5.4 and 5.8 units per hour** (overall 5.58). There's no clear underperformer, so coaching individual pickers wouldn't move productivity much. Fixing peak-hour staffing (finding 1) matters more.
 
@@ -165,7 +165,7 @@ Warehouse_ops_Analytics/
 ├── data/
 │   ├── orders.csv, skus.csv, pickers.csv, deliveries.csv   Raw tables
 │   └── picker_uph.csv, sku_velocity.csv, ...               Query results
-└── docs/                                README images
+└── *.png                                 README images
 ```
 
 </details>
